@@ -34,7 +34,6 @@ bld/
 .vs/
 
 # Visual Studio for Mac
-.vscode/
 .idea/
 
 # MSTest test results
@@ -149,3 +148,5 @@ PublishProfiles/
 # =========================
 # End of file
 # =========================
+config.bat
+node_modules
